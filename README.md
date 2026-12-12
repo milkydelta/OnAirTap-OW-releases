@@ -1,4 +1,4 @@
-# ![OnAirTap Banner](media/banner.png)
+# ![OnAirTap Banner](banner.png)
 
 OnAirTap is a tool for mixed reality capture and/or avatars in some VR games.
 It works on both Windows and Linux.
